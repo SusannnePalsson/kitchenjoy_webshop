@@ -1,0 +1,110 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #fafafa;
+}
+
+header {
+    background-color: #F3E9D7;
+    color: #333;
+    padding: 4px 16px;    /* mindre padding */
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 2px solid #B24A3E;
+}
+
+nav button {
+    background: #B24A3E;
+    color: white;
+    border: none;
+    padding: 8px 14px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+nav button:hover {
+    background: #8E372F;
+}
+
+
+#content {
+    padding: 20px;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+h2 {
+    margin-top: 0;
+}
+
+.product, .cart-item, .order-card, .admin-box, .campaign-box {
+    background: white;
+    border: 1px solid #ddd;
+    padding: 15px;
+    margin-bottom: 15px;
+    border-radius: 6px;
+}
+
+.product button {
+    background: #2ECC40;
+}
+
+.product button:hover {
+    background: #239c2b;
+}
+
+.cart-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.cart-item button {
+    background: #FF4136;
+}
+
+.cart-item button:hover {
+    background: #c92f27;
+}
+
+.order-card h3 {
+    margin-top: 0;
+}
+
+.order-lines {
+    margin-top: 10px;
+    padding-left: 15px;
+    border-left: 3px solid #eee;
+}
+
+.order-line {
+    margin-bottom: 5px;
+}
+
+.admin-box, .campaign-box {
+    background: #fff6e6;
+    border: 1px solid #e0b96d;
+}
+
+.admin-box input, .campaign-box input {
+    width: 80px;
+}
+
+label {
+    display: block;
+    margin-top: 5px;
+}
+
+button.small {
+    padding: 4px 8px;
+    font-size: 0.8rem;
+}
+
+#logo {
+    height: 120px;
+    width: auto;
+    vertical-align: middle;
+}
+
